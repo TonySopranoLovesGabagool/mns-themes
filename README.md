@@ -30,10 +30,10 @@ Navy glass under a huge copper harvest moon, copper accents.
 https://tonysopranolovesgabagool.github.io/mns-themes/harvestmoon.css
 ```
 
-### Midnight Screening
-Dark glass inside an old movie palace, projector beam from the corner, silver accents.
+### Silent Night
+Frosted glass framed in glowing cranberry, pine and gold, with Christmas lights strung across the logo.
 ```
-https://tonysopranolovesgabagool.github.io/mns-themes/midnightscreening.css
+https://tonysopranolovesgabagool.github.io/mns-themes/silentnight.css
 ```
 
 ### Liquid Glass
