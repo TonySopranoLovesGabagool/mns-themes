@@ -457,3 +457,33 @@ html .torrent-icons__featured { color: var(--cy); }
 html .footer a:hover { color: var(--cy); }
 html .post { transition: box-shadow .2s ease; }
 html .post:focus-within { box-shadow: 0 0 0 1px var(--cy-a), 0 0 14px rgba(242, 208, 138, .12); }
+
+
+/* christmas lights draped across the wordmark */
+html .top-nav__branding .top-nav__site-logo { position: relative; }
+html .top-nav__branding .top-nav__site-logo::before,
+html .top-nav__branding .top-nav__site-logo::after {
+  content: "";
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  top: -10px;
+  height: 22px;
+  pointer-events: none;
+  background-size: 50% 22px;
+  background-repeat: repeat-x;
+}
+html .top-nav__branding .top-nav__site-logo::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='22' viewBox='0 0 120 22' preserveAspectRatio='none'%3E%3Cfilter id='b' x='-50%25' y='-50%25' width='200%25' height='200%25'%3E%3CfeGaussianBlur stdDeviation='2.6'/%3E%3C/filter%3E%3Cg filter='url(%23b)'%3E%3Ccircle cx='15' cy='14.3' r='6.5' fill='%23ff5a64'/%3E%3Ccircle cx='45' cy='14.3' r='6.5' fill='%23ffe6a6'/%3E%3Ccircle cx='75' cy='14.3' r='6.5' fill='%235fd27d'/%3E%3Ccircle cx='105' cy='14.3' r='6.5' fill='%23ffd27a'/%3E%3C/g%3E%3C/svg%3E");
+  opacity: .8;
+  animation: sn-twinkle 2.8s ease-in-out infinite alternate;
+}
+html .top-nav__branding .top-nav__site-logo::after { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='22' viewBox='0 0 120 22' preserveAspectRatio='none'%3E%3Cpath d='M0 4 Q15 12 30 4 Q45 12 60 4 Q75 12 90 4 Q105 12 120 4' fill='none' stroke='%233a3426' stroke-width='1.2'/%3E%3Crect x='13.6' y='8.4' width='2.8' height='2.5' rx='.5' fill='%23302a1e'/%3E%3Cellipse cx='15' cy='14.3' rx='2.7' ry='3.5' fill='%23ff5a64'/%3E%3Crect x='43.6' y='8.4' width='2.8' height='2.5' rx='.5' fill='%23302a1e'/%3E%3Cellipse cx='45' cy='14.3' rx='2.7' ry='3.5' fill='%23ffe6a6'/%3E%3Crect x='73.6' y='8.4' width='2.8' height='2.5' rx='.5' fill='%23302a1e'/%3E%3Cellipse cx='75' cy='14.3' rx='2.7' ry='3.5' fill='%235fd27d'/%3E%3Crect x='103.6' y='8.4' width='2.8' height='2.5' rx='.5' fill='%23302a1e'/%3E%3Cellipse cx='105' cy='14.3' rx='2.7' ry='3.5' fill='%23ffd27a'/%3E%3C/svg%3E"); }
+@keyframes sn-twinkle {
+  0% { opacity: .35; }
+  50% { opacity: .9; }
+  100% { opacity: .6; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html .top-nav__branding .top-nav__site-logo::before { animation: none; }
+}
